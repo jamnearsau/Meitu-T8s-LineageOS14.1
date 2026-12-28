@@ -4,6 +4,7 @@
 
 A non-official LineageOS 14.1 (Android 7.1.2) port for the Meitu T8s (VictoriaS, MediaTek MT6797X).
 
+- ！！！请不要给美图T8刷入本ROM ！！！
 - **设备**：VictoriaS (Meitu T8s)
 - **Android 版本**：7.1.2（LineageOS 14.1）
 - **最新包**：V35，2026-12-10 构建 → 见 [Releases](../../releases)
