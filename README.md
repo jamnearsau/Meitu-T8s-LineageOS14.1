@@ -1,4 +1,4 @@
-# Meitu T8s · LineageOS 14.1 移植
+# LineageOS 14.1 For Meitu T8s （非官方）
 
 把 **LineageOS 14.1（Android 7.1.2）** 移植到 **美图 T8s（VictoriaS / MP1701，联发科 Helio X27 / MT6797X）** 的非官方版本。
 
