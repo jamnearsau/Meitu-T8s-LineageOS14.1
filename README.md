@@ -70,14 +70,12 @@ A non-official LineageOS 14.1 (Android 7.1.2) port for the Meitu T8s (VictoriaS,
 ## 刷入方法
 
 1. 手机需已解锁 Bootloader 并刷入 **TWRP**。
-2. 把ROM包拷到内置存储。
-3. 进入TWRP → 双清 → 刷入ROM
-   - 脚本会校验机型，非 `VictoriaS` / `T8s` / `MP1701` 会报错并中止。
+2. 进入TWRP → 双清 → 格式化Data → 拷贝ROM → 刷入ROM
    - 刷机前建议**先双清**（Data / Cache），升级同系列包可不双清。
-4. 重启。首次开机会比平常久（3~5分钟）
+   - ROM刷入大约需要5-8分钟，期间进度条不动是正常情况。
+3. 重启。首次开机会比平常久（3~5分钟）
 5. 开机后如需排查调试，把 `/sdcard/meitu_boot.log` 拿出来分析就行（无需root）。
 
-> 不要只单独刷 boot 分区，本机 boot 分区在 Android 运行时有写保护，改动请卡刷整包。
 
 ---
 
@@ -94,7 +92,7 @@ A non-official LineageOS 14.1 (Android 7.1.2) port for the Meitu T8s (VictoriaS,
 
 | 版本 | 日期 | 说明 |
 |---|---|---|
-| V36 | 2026-12-29 | RIL 空指针补丁、补齐原厂 RIL 属性（插卡"无服务"），修复了录像报错could not start meida recorder，can’t start video recording |
+| V35.1 | 2026-12-29 | RIL 空指针补丁、补齐原厂 RIL 属性（插卡"无服务"），修复了一些细节 |
 | V35 | 2026-12-10 | 修复振动（VibeOS HAL + `immvibed`）；修复指南针（`af7133ed`）；身份串改为 VictoriaS |
 
 ---
