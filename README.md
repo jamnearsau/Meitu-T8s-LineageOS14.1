@@ -56,7 +56,7 @@ A non-official LineageOS 14.1 (Android 7.1.2) port for the Meitu T8s (VictoriaS,
 | 前 & 后摄像头画面 | ✅ 正常 |
 | 前 & 后闪光灯开启 | ✅ 正常 |
 | 拍照 | ✅ 正常 |
-| 录像 | ❌ 修复中 |
+| 录像 | ❌ V36修复中 |
 | 距离传感器 / 加速度 / 陀螺仪 | ✅ 正常 |
 | 指南针（磁力计） | ✅ 正常 |
 | GPS 定位 | ⬜ 未验证（HAL 已通） |
@@ -94,8 +94,8 @@ A non-official LineageOS 14.1 (Android 7.1.2) port for the Meitu T8s (VictoriaS,
 
 | 版本 | 日期 | 说明 |
 |---|---|---|
+| V36 | 2026-12-29 | RIL 空指针补丁、补齐原厂 RIL 属性（插卡"无服务"），修复了录像报错could not start meida recorder，can’t start video recording |
 | V35 | 2026-12-10 | 修复振动（VibeOS HAL + `immvibed`）；修复指南针（`af7133ed`）；身份串改为 VictoriaS |
-| V36 | 开发中 | RIL 空指针补丁、补齐原厂 RIL 属性（插卡"无服务"） |
 
 ---
 
